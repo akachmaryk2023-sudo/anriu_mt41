@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Підписка</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #263238;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background: #37474f;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc80;
+}
+
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+button {
+    background: #263238;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #455a64;
+}
+
+footer {
+    background: #263238;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Підписка</h1>
+    <p>Будьте в курсі цікавих подорожей!</p>
+</header>
+
+<nav>
+    <a href="index.html">Головна</a>
+    <a href="lviv.html">Львів</a>
+    <a href="paris.html">Париж</a>
+    <a href="tokyo.html">Токіо</a>
+    <a href="gallery.html">Галерея</a>
+    <a href="contacts.html">Контакти</a>
+    <a href="subscription.html">Підписка</a>
+</nav>
+
+<div class="container">
+
+    <h2>Підпишіться на новини!</h2>
+
+    <p>
+        Отримуйте цікаві факти про Львів,
+        Париж і Токіо, дізнавайтеся про нові
+        місця та відкривайте світ разом з нами!
+    </p>
+
+    <form action="#" method="post">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Введіть ваше ім'я"
+            required
+        >
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Введіть вашу електронну пошту"
+            required
+        >
+
+        <button type="submit">Підписатися</button>
+
+    </form>
+
+    <p>Дякуємо, що подорожуєте разом з нами!</p>
+
+</div>
+
+<footer>
+    <p>© 2026 Міста світу | Усі права захищені</p>
+</footer>
+
+</body>
+</html>
